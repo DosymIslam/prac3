@@ -6,4 +6,4 @@ def add(a, b):
 add_lambda = lambda a, b: a + b
 
 print(add(5, 3))
-print(add_lambda(5, 3))
+print(add_lambda(5, 2))

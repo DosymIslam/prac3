@@ -1,6 +1,6 @@
 # *args example
 def add_numbers(*args):
-    """Adds any number of arguments."""
+    """Adds any number of arguments"""
     return sum(args)
 
 

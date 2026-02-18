@@ -16,4 +16,4 @@ def full_name(first, last):
 print(multiply(3, 4))
 print(power(5))
 print(power(2, 3))
-print(full_name("John", "Doe"))
+print(full_name("Era", "isa"))

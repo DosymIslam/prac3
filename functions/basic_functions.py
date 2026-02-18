@@ -26,7 +26,7 @@ def is_even(number):
     return number % 2 == 0
 
 
-# Testing
+# Test
 greet("Ali")
 print(square(5))
 print_list(["apple", "banana", "cherry"])

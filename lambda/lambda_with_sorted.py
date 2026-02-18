@@ -1,5 +1,5 @@
 students = [
-    {"name": "Islam", "grade": 17},
+    {"name": "Islam", "grade": 89},
     {"name": "Nurka", "grade": 19},
     {"name": "Beka", "grade": 18}
 ]
